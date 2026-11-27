@@ -21,7 +21,7 @@ Reproduce the basic GTB_QCD pipeline in three steps:
      `theories/qcd/GTB_program/data/matrices/`.
 
 2. **Run optimization (Python)**  
-   - Open 'theories/qcd/GTB_program/gtb.ipynb' in Jupyter notebook and run 
+   - Open `theories/qcd/GTB_program/gtb.ipynb` in Jupyter notebook and run 
    - Output: results are saved into  
      `theories/qcd/GTB_program/data/results/` (in `.json` formats).
 
