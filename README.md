@@ -6,7 +6,7 @@
 
 
 This repository contains the **Gauge Theory Bootstrap** code applied to **QCD**.  
-The workflow combines **Mathematica** and **Jupyter notebook**: Mathematica generates numerical kernels, Jupyter runs the optimization, and Mathematica plots the results.
+The workflow combines **Mathematica** and **Jupyter Notebook**: Mathematica generates numerical kernels, Jupyter Notebook runs the optimization, and Mathematica plots the results.
 
 ---
 
