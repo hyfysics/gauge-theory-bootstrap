@@ -58,11 +58,11 @@ gauge-theory-bootstrap/
 ## Requirements
 
 - **Mathematica** 
-- **Jupyter notebook**   
-  - need mosek fusion [MOSEK license](https://www.mosek.com/products/academic-licenses/)   
+- **Jupyter Notebook**   
+  - need Mosek Fusion [MOSEK license](https://www.mosek.com/products/academic-licenses/)   
 
 ---
 
 ## Note
 
-The gtb.ipynb in GTB_program was translated by Claude (in April 2026) into Jupyter notebook from earlier human-written Matlab programs. This made possible to use Mosek Fusion for Python for fast numerical runs.
+The gtb.ipynb in GTB_program was translated by Claude (in April 2026) into Jupyter Notebook from earlier human-written Matlab programs. This made possible to use Mosek Fusion for Python for fast numerical runs.
