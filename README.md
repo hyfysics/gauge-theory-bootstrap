@@ -6,7 +6,7 @@
 
 
 This repository contains the **Gauge Theory Bootstrap** code applied to **QCD**.  
-The workflow combines **Mathematica** and **Jupyter notebook**: Mathematica generates numerical kernels, Python runs the optimization, and Mathematica plots the results.
+The workflow combines **Mathematica** and **Jupyter notebook**: Mathematica generates numerical kernels, Jupyter runs the optimization, and Mathematica plots the results.
 
 ---
 
@@ -65,4 +65,4 @@ gauge-theory-bootstrap/
 
 ## Note
 
-The gtb.ipynb in GTB_program was translated by Claude (in April 2026) into Jupyter notebook from earlier human-written Matlab program. This made possible to use Mosek Fusion for Python for fast numerical runs.
+The gtb.ipynb in GTB_program was translated by Claude (in April 2026) into Jupyter notebook from earlier human-written Matlab programs. This made possible to use Mosek Fusion for Python for fast numerical runs.
