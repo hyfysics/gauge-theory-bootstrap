@@ -65,4 +65,4 @@ gauge-theory-bootstrap/
 
 ## Note
 
-The gtb.ipynb in GTB_program was translated by Claude (in April 2026) into Jupyter Notebook from earlier human-written Matlab programs. This made possible to use Mosek Fusion for Python for fast numerical runs.
+The gtb.ipynb in GTB_program was translated by Claude (in March 2026) into Jupyter Notebook from earlier human-written Matlab programs. This made possible to use Mosek Fusion for Python for fast numerical runs.
